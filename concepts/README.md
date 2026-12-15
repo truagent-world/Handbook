@@ -1,6 +1,6 @@
 # Concepts
 
-Four short chapters explaining **why TruLab exists** and **how it works under the hood**. They read best in order from `01` to `04`.
+Four short chapters explaining **why TruAgent exists** and **how it works under the hood**. They read best in order from `01` to `04`.
 
 | # | Chapter |
 | --- | --- |

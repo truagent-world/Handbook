@@ -1,12 +1,12 @@
 # TruAgent Documentation
 
-Documentation for the **TruAgent** ecosystem, powered by the [TruLab](https://github.com/truagent-world/TruLab) core kernel. Whether you are running your first controlled experiment, building a custom scenario, or hacking on the kernel, everything is organized into four short sections.
+**TruAgent** is a platform for running controlled multi-agent experiments. [TruLab](https://github.com/truagent-world/TruLab) provides the execution kernel and command-line interface. Whether you are running your first controlled experiment, building a custom scenario, or hacking on the kernel, everything is organized into four short sections.
 
 **Ecosystem**: [TruLab](https://github.com/truagent-world/TruLab) (core kernel & CLI) · [Frontend](https://github.com/truagent-world/Frontend) (Web UI) · [Scenarios](https://github.com/truagent-world/Scenarios) (runnable scenario packages)
 
 ## Where to Start
 
-- **New to TruLab?** Install via the [TruLab README](https://github.com/truagent-world/TruLab), then follow [01 CLI Quickstart](guide/01-quickstart.md) (or open the in-app [Web User Guide](http://localhost:8766/user-guide.html) once the local server is running).
+- **New to TruAgent?** Install via the [TruLab README](https://github.com/truagent-world/TruLab), then follow [01 CLI Quickstart](guide/01-quickstart.md) (or open the in-app [Web User Guide](http://localhost:8766/user-guide.html) once the local server is running).
 - **Authoring or customizing a scenario?** Read [04 Scenario Protocol](concepts/04-scenario-protocol.md), try [02 Custom Code & Extensions](guide/02-custom-code.md), and keep [Scenario Contract](reference/scenario-contract.md) open as a lookup.
 - **Curious how the platform works under the hood?** Read [Concepts 01–04](concepts/README.md) in order — each chapter takes a few minutes and includes an architecture diagram.
 
@@ -20,7 +20,7 @@ Documentation for the **TruAgent** ecosystem, powered by the [TruLab](https://gi
 2. [02 Custom Code & Extensions](guide/02-custom-code.md) — Add L1 `OVERRIDES` or an L2 `WorldHandler` in Quick Start or the CLI.
 3. [03 Environment & Troubleshooting](guide/03-troubleshooting.md) — Diagnose setup issues (`check_env.py`) and fix common errors.
 
-### [Concepts](concepts/README.md) — How TruLab Works
+### [Concepts](concepts/README.md) — How TruAgent Works
 
 1. [01 Design Philosophy](concepts/01-design-philosophy.md) — Why multi-agent systems need a dedicated environment layer.
 2. [02 Overall Architecture](concepts/02-overall-architecture.md) — How the Web UI, CLI, packages, kernel, and run artifacts fit together.

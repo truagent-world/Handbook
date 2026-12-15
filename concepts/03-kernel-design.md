@@ -4,7 +4,7 @@ The TruLab kernel does three jobs: enforce the scenario's rules, schedule agent 
 
 ## Three Primitives, Two Pipes
 
-Everything in TruLab boils down to **three orthogonal primitives** wired together by **two symmetric pipes**. Because they stay independent, you can change roles, world policies, or task workflows without tangling them up.
+The TruLab kernel uses **three orthogonal primitives** wired together by **two symmetric pipes**. Because they stay independent, you can change roles, world policies, or task workflows without tangling them up.
 
 ![Kernel Abstractions and Semantic Model](../assets/kernel-objects-and-context.svg)
 

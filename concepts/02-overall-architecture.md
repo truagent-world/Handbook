@@ -1,6 +1,6 @@
 # 02 Overall Architecture
 
-TruLab is built in four layers glued together by a single **Scenario package** format, a deterministic **Core IR**, and self-contained **Run artifacts**. Whether you click through Quick Start or script everything in the CLI, you are driving the exact same kernel.
+TruAgent has four layers connected by a shared **Scenario package** format, a deterministic **Core IR**, and self-contained **Run artifacts**. Both the Web UI and the CLI run experiments through the same **TruLab kernel**.
 
 ![TruLab Overall Architecture](../assets/platform-overall-architecture.svg)
 
@@ -17,7 +17,7 @@ Each **Scenario** is a self-contained folder: `scenario.json` declares the rules
 
 Saved **Cases** live under `scenarios/<scenario>/cases/<case>/`. Each Case is a complete, independent copy that goes through the exact same validation and execution pipeline as its parent.
 
-### 3. Platform Kernel (`trulab/`)
+### 3. TruLab Kernel (`trulab/`)
 
 The loader compiles each package into **Core IR** and runs static consistency checks. At runtime, the **Control Plane** schedules agents, advances tasks and events, and coordinates channels over Raft. Each agent runs inside an isolated OS sandbox and touches controlled resources exclusively through `WorldGateway`.
 

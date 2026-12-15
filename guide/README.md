@@ -12,7 +12,7 @@ Hands-on guides for running experiments with the `trulab` CLI, extending scenari
 
 ## Keep Exploring
 
-- Understand the ideas behind TruLab → [Concepts](../concepts/README.md)
+- Understand the ideas behind TruAgent → [Concepts](../concepts/README.md)
 - Browse built-in environments → [Scenarios](../scenarios/README.md)
 - Look up schema fields or `usage.json` → [Reference](../reference/README.md)
 

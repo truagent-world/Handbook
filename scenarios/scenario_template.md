@@ -1,6 +1,6 @@
 # scenario_template: Scenario Template
 
-The cleanest starting point for building your own Scenario. It packs four common TruLab patterns into one small, readable package: a homogeneous agent pool, optimistic-locked database tables, a guarded review step, and timed/world events.
+The cleanest starting point for building your own Scenario. It packs four common TruAgent scenario patterns into one small, readable package: a homogeneous agent pool, optimistic-locked database tables, a guarded review step, and timed/world events.
 
 ![Scenario Template Diagram](../assets/scenario-template.svg)
 
