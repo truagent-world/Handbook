@@ -9,7 +9,7 @@ A realistic customer-support desk backed by the full upstream τ-bench retail da
 - **Data**: Full upstream `sierra-research/tau-bench` (MIT) retail SQLite dataset and English store policy, with zero synthetic noise. `scripts/sample_tau_retail.py` (`--mode random --seed 158`) draws 6 unique tickets from `tasks_test` across staggered arrival times.
 - **Workflow**: Keeps all 15 official τ-retail tools and the end-to-end loop: authenticate customer → inspect user/order/product/payment state → apply policy-compliant change or escalate to a human.
 - **Sampling report**: `scenarios/tau_retail_fulfillment/reports/sampling_report.{md,json}` (experimenter-only).
-- **Runnable package**: [scenario-data/tau_retail_fulfillment](https://github.com/truagent-world/scenario-data/tree/main/tau_retail_fulfillment)
+- **Runnable package**: [Scenarios/tau_retail_fulfillment](https://github.com/truagent-world/Scenarios/tree/main/tau_retail_fulfillment)
 
 ## Agents
 

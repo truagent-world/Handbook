@@ -8,7 +8,7 @@ The cleanest starting point for building your own Scenario. It packs four common
 
 - **Reference package**: Synthetic "resource HOLD → independent review ruling" workflow using both L1 rules and an L2 `WorldHandler`.
 - **Bonus minimal examples**: `examples/minimal_db_scenario.json` + `world/seed.sql` shows the smallest possible pure-L1 setup (no `handler.py`), and `examples/tasks_overlay.json` shows injecting extra tasks via `--tasks-file`.
-- **Runnable package**: [scenario-data/scenario_template](https://github.com/truagent-world/scenario-data/tree/main/scenario_template)
+- **Runnable package**: [Scenarios/scenario_template](https://github.com/truagent-world/Scenarios/tree/main/scenario_template)
 
 ## Agents
 

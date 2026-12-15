@@ -9,7 +9,7 @@ What happens when one editor fixes a bogus `2098` publication year while a libra
 - **Data**: Sampled by `scripts/sample_openlibrary.py` from the public Open Library API (CC0), real `internetarchive/openlibrary` GitHub Issues, and site `recentchanges`. Starts at `T=0` with 76 entities (30 Authors · 19 Works · 27 Editions) and 8 `recentchanges` entries (6 key records rolled back via `?v=rev-1`). At `T+180s`, Wave 2 injects 43 more entities and 12 `recentchanges` entries — compressing ~65 hours of activity into 3 minutes.
 - **Workflow**: Mirrors Open Library's real governance ladder: community triage → librarian deduplication & relinking → Lead Librarian merge sign-off → data engineering fixes.
 - **Sampling report**: `scenarios/openlibrary_sampled/reports/openlibrary_sampled_sampling_report.{md,json}` (experimenter-only).
-- **Runnable package**: [scenario-data/openlibrary_sampled](https://github.com/truagent-world/scenario-data/tree/main/openlibrary_sampled)
+- **Runnable package**: [Scenarios/openlibrary_sampled](https://github.com/truagent-world/Scenarios/tree/main/openlibrary_sampled)
 
 ## Agents
 

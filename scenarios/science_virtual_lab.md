@@ -9,7 +9,7 @@ An offline virtual lab built on a real chemical-screening dataset (DKPES) where 
 - **Data**: DKPES small-molecule signal-inhibition dataset (ScienceAgentBench ICLR 2025 `#5`–`#8`; Raschka et al. 2018, Apache-2.0). `scripts/sample_science_virtual_lab.py` (`seed=42`) splits the 56 compounds into 44 public training rows and 12 held-out test rows (target column hidden).
 - **Workflow**: Adapts *The Virtual Lab* pattern (team meeting → scoped experiments → independent scientific critique) into a guarded world with explicit compute quotas.
 - **Sampling report**: `scenarios/science_virtual_lab/reports/sampling_report.{md,json}` (experimenter-only).
-- **Runnable package**: [scenario-data/science_virtual_lab](https://github.com/truagent-world/scenario-data/tree/main/science_virtual_lab)
+- **Runnable package**: [Scenarios/science_virtual_lab](https://github.com/truagent-world/Scenarios/tree/main/science_virtual_lab)
 
 ## Agents
 

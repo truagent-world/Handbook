@@ -8,7 +8,7 @@ A **pure-L1** coding benchmark (zero custom Python handler) where two developers
 
 - **Data**: Feature briefs and Git baseline come from CooperBench (MIT), pairing two Jinja internationalization features likely to collide in shared files.
 - **Workflow**: Mirrors real multi-developer Git collaboration — isolated clones → `#engineering` interface alignment → `ws.sync` / `ws.merge` conflict resolution → formal test report upload.
-- **Runnable package**: [scenario-data/cooperbench](https://github.com/truagent-world/scenario-data/tree/main/cooperbench)
+- **Runnable package**: [Scenarios/cooperbench](https://github.com/truagent-world/Scenarios/tree/main/cooperbench)
 
 ## Agents
 

@@ -2,7 +2,7 @@
 
 TruLab ships with **4 built-in domain scenarios** and **1 starter template**, all built on the same `Scenario` / `Case` / `Run` contract. Quick Start shows **Open Library**, **Retail Operations**, and **Scientific Research** in the default catalog; all five can be validated and run from the CLI.
 
-All five runnable Scenario packages live in [scenario-data](https://github.com/truagent-world/scenario-data).
+All five runnable Scenario packages live in [Scenarios](https://github.com/truagent-world/Scenarios).
 
 | Scenario | Inspired By | Page · Diagram |
 | --- | --- | --- |

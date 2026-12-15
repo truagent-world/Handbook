@@ -2,7 +2,7 @@
 
 Documentation for the **TruAgent** ecosystem, powered by the [TruLab](https://github.com/truagent-world/TruLab) core kernel. Whether you are running your first controlled experiment, building a custom scenario, or hacking on the kernel, everything is organized into four short sections.
 
-**Ecosystem**: [TruLab](https://github.com/truagent-world/TruLab) (core kernel & CLI) · [Frontend](https://github.com/truagent-world/Frontend) (Web UI) · [scenario-data](https://github.com/truagent-world/scenario-data) (runnable scenario packages)
+**Ecosystem**: [TruLab](https://github.com/truagent-world/TruLab) (core kernel & CLI) · [Frontend](https://github.com/truagent-world/Frontend) (Web UI) · [Scenarios](https://github.com/truagent-world/Scenarios) (runnable scenario packages)
 
 ## Where to Start
 
