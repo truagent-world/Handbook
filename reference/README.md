@@ -4,10 +4,10 @@ Concise technical specs for TruLab's scenario package contract and token usage a
 
 ## Core Specs
 
-| Document | What It Covers |
-| --- | --- |
-| [Scenario Contract](scenario-contract.md) | `schema_version: "3.0"` layout, five deterministic expansion rules, full `config` syntax, L2 `WorldHandler` SDK, and static validation |
-| [Token Usage](usage.md) | `runs/<run_id>/usage.json` schema, `partial` / coverage rules, multi-runtime deduplication, and custom `command` reporting |
+| Document |
+| --- | 
+| [Scenario Contract](scenario-contract.md) |
+| [Token Usage](usage.md) | 
 
 ## Module-Local Specs
 

@@ -4,11 +4,11 @@ Hands-on guides for running experiments with the `trulab` CLI, extending scenari
 
 ## Guides
 
-| # | Document | When to Read It |
-| --- | --- | --- |
-| 01 | [CLI Quickstart](01-quickstart.md) | Running your first controlled experiment, cloning Cases, batching runs, and inspecting traces |
-| 02 | [Custom Code & Scenario Extensions](02-custom-code.md) | Adding L1 rules beyond the web forms or writing an L2 Python `WorldHandler` |
-| 03 | [Environment & Troubleshooting](03-troubleshooting.md) | Diagnosing setup issues (`check_env.py`) and fixing common runtime or save errors |
+| # | Document |
+| --- | --- |
+| 01 | [CLI Quickstart](01-quickstart.md) | 
+| 02 | [Custom Code & Scenario Extensions](02-custom-code.md) | 
+| 03 | [Environment & Troubleshooting](03-troubleshooting.md) | 
 
 ## Keep Exploring
 
