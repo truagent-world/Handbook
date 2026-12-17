@@ -19,15 +19,17 @@ Most organizational questions are hard to settle on paper and risky to test in p
 - What belongs in public guidelines versus role-private notes?
 - How much autonomy helps before reliability drops?
 
-With TruAgent, you clone a parent **Scenario** into independent **Cases**, change **one variable at a time** (say, locking mode or review gating), and compare what actually happened across runs.
+With standard approaches, running clean "what-if" experiments is hard: **live deployments** carry real data that tests cannot safely overwrite or reset, **fixed benchmarks** can omit the outages, arrival rates, and shared-state interactions you actually care about, and **recorded tool replies** break as soon as a modified agent takes a new action. What you need is a fixed starting state and repeatable incoming events inside an isolated environment that genuinely responds to new actions.
+
+With TruAgent, you clone a parent **Scenario** into independent **Cases**, change **one variable at a time** (say, locking mode, team structure, or review gating), and compare what actually happened across runs.
 
 ## Three Guiding Principles
 
 TruAgent treats the environment as standalone infrastructure — decoupled from models, harnesses, and orchestration libraries:
 
-- **Realism**: Actions have real consequences. When a support agent refunds an order, every other agent querying that order sees the updated state immediately.
-- **Reliability**: Identical scenario packages always compile to the exact same initial Core IR, and every Run logs task transitions, events, and world mutations independently so you can trace who read or wrote what and when. (Models and concurrent timing still vary across runs — that's part of what you're measuring.)
-- **Scalability**: Start simple with **L1 declarative rules** in `scenario.json`, and drop into an optional **L2 Python `WorldHandler`** whenever a domain needs atomic multi-table logic. Mix Scenarios, Cases, and runtimes freely while the kernel schedules agents in parallel.
+- **Realism**: Shared mutable records carry real consequences and respond to new actions — going beyond toy tasks or replayed tool responses. When a support agent refunds an order, every other agent querying that order sees the updated state immediately; permissions, locking, outages, and timed events behave like a working system inside an isolated sandbox.
+- **Observability**: Capture full traces of every run — going beyond pass or fail. Identical scenario packages compile to the same initial Core IR, while the control plane and `WorldGateway` independently record every arrival, task transition, message, tool call, conflict, write, and token count in aligned timelines. You can trace who read or wrote what, which writes were rejected, where queue wait separated from actual work, and where cost went. (Models and concurrent timing still vary across runs — that's part of what you're measuring.)
+- **Scalability**: One reusable kernel extends cleanly to new environments and runs isolated, controlled trials in parallel. Start simple with **L1 declarative rules** in `scenario.json` (files, SQLite databases, workspaces, and read-only mounts), and drop into an optional **L2 Python `WorldHandler`** whenever a domain needs atomic multi-table logic, guards, or invariants. Mix Scenarios, Cases, and agent runtimes freely across concurrent runs.
 
 ## Making Collaboration Failures Visible
 

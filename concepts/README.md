@@ -17,4 +17,4 @@ Four short chapters explaining **why TruAgent exists** and **how it works under 
 
 ---
 
-[Back to Documentation Index](../README.md)
+[Back to Handbook Index](../README.md)

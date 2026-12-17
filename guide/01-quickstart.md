@@ -2,7 +2,7 @@
 
 This guide walks you through running a controlled multi-agent experiment from the terminal with `trulab` — cloning Cases, running A/B comparisons (or batches), and inspecting traces and token usage.
 
-> Prefer a visual workflow? Start the local server (`python3 -m trulab.web --session-admin --port 8766`) and open the in-app [Web User Guide](http://localhost:8766/user-guide.html).
+> Prefer a visual workflow? Start the local server (`python3 -m trulab.web --session-admin --port 8766`) and follow [Web Quickstart](01-web-quickstart.md).
 
 ---
 
@@ -17,7 +17,7 @@ python3 tools/check_env.py --mode cli --strict
 ```
 
 - **Offline work** (validation, Case management, offline reports) only needs Python 3.9+ and built-in `sqlite3`.
-- **Live runs** also need the local Raft service (`./raftdev start trulab`, port `13051`), an agent runtime (`pi`, `dsh`, or a custom `command`), and sandbox authorization. If anything fails, see [03 Environment & Troubleshooting](03-troubleshooting.md).
+- **Live runs** also need the local Raft service (`./raftdev start trulab`, port `13051`), an agent runtime (`pi`, `dsh`, or a custom `command`), and sandbox authorization. See [Environment Setup](00-setup.md) for full installation steps, or [03 Environment & Troubleshooting](03-troubleshooting.md) if anything fails.
 
 ---
 

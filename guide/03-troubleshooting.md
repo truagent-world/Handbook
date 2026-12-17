@@ -52,7 +52,7 @@ python3 tools/check_env.py --json              # Machine-readable JSON output
 
 - **Symptom**: `check_env.py` finds neither `pi` nor `dsh`, or turns fail immediately on startup.
 - **Fix**:
-  - **Pi**: Install the pinned version (`npm install -g @earendil-works/pi-coding-agent@1.8.0`), verify Node `>= 22.19` and `pi --version`, and make sure sandbox OS accounts can execute both binaries.
+  - **Pi**: Install the pinned version (`npm install -g @earendil-works/pi-coding-agent@1.8.0`), verify Node.js `>= 22.19` (`24` recommended when also running Raft) and `pi --version`, and make sure sandbox OS accounts can execute both binaries.
   - **dsh**: Verify `dsh --version` and `zstd --version` (`brew install zstd` on macOS; `sudo apt install zstd` on Debian/Ubuntu).
   - **Custom `command`**: Use **absolute paths** inside your `--agent-runtimes` JSON that sandbox accounts can read and execute.
   - Restart the web server or shell after installing new tools.
@@ -75,7 +75,7 @@ python3 tools/check_env.py --json              # Machine-readable JSON output
 
 - **Symptom**: The Run ends quickly before delayed tickets or Wave 2 events fire.
 - **Fix**:
-  1. **Check your time limit**: In `openlibrary_sampled`, delayed events arrive at `90s`, `135s`, and `180s`. Make sure `--duration` leaves room for both arrival and execution.
+  1. **Check your time limit**: In `openlibrary_sampled`, delayed events arrive at `45s` (Issue `#14666`), `90s` (duplicate report), `135s` (year `2098` investigation), and `180s` (Wave 2 + change-stream audit). Make sure `--duration` leaves room for both arrival and execution.
   2. **Check `blocking` and `--idle-timeout`**: Events default to `blocking: false`, so an idle gap can trigger early convergence. Set `"blocking": true` on events that must fire, or raise/omit `--idle-timeout` while debugging (see [How a Run Ends](../concepts/03-kernel-design.md#how-a-run-ends)).
 
 ### 7. Missing Saved Run, `409` Delete Error, or Resume Fingerprint Mismatch
@@ -99,4 +99,4 @@ python3 tools/check_env.py --json              # Machine-readable JSON output
 
 ---
 
-[Previous · 02 Custom Code & Scenario Extensions](02-custom-code.md) · [Guide Index](README.md) · [Documentation Index](../README.md)
+[Previous · 02 Custom Code & Scenario Extensions](02-custom-code.md) · [Guide Index](README.md) · [Handbook Index](../README.md)

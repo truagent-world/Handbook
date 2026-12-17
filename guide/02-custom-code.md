@@ -67,7 +67,7 @@ class CustomWorld(WorldHandler):
 
 ## 2. Quick Start Web Workflow
 
-1. Open any scenario in [Quick Start](http://localhost:8766/quick-start.html) and click **Code** (the orange wrench in the top-right corner).
+1. Open any scenario in **Quick Start** (`http://localhost:8766/quick-start.html` once the local server is running; see [Environment Setup](00-setup.md)) and click **Code** (the orange wrench in the top-right corner).
 2. Click **Download Current .py** to grab `scenario_custom_code.py` pre-filled with existing non-form rules, any handler, and commented examples.
 3. Edit it locally and click **Upload .py File**:
    - Pure additions merge right away.

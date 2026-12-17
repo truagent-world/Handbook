@@ -18,4 +18,4 @@ Kept right next to the frontend code they describe:
 
 ---
 
-[Back to Documentation Index](../README.md)
+[Back to Handbook Index](../README.md)

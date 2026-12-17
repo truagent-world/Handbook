@@ -98,4 +98,4 @@ Custom `command` adapters can report usage in two ways:
 
 ---
 
-[Reference Index](README.md) · [Scenario Contract](scenario-contract.md) · [Documentation Index](../README.md)
+[Reference Index](README.md) · [Scenario Contract](scenario-contract.md) · [Handbook Index](../README.md)
