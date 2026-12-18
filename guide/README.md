@@ -7,7 +7,6 @@ In Open Library, one agent corrects a book’s publication year while another mo
 ## Start Here
 
 - **[Explore recorded case studies](https://truagent-world.github.io/TruLab.html#exploration)** — Browse seven real Open Library experiments with interactive replays and recorded traces. No API key or local install required.
-- **[Try the classic simulated trace](https://truagent-world.github.io/case.html?id=concurrent-edits#case-trace)** — Select the red marker at **37s** on the Librarian row and compare it with the green marker at **51s**.
 - **[Set up & run it yourself](00-setup.md)** — Install TruLab locally, launch a web session or run from the CLI, and supply your own model API key.
 - **[Check token usage](01-web-quickstart.md#token-usage)** — Inspect how many tokens each agent, model, and task used in `usage.json` or **Run History**.
 
