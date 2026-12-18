@@ -4,8 +4,6 @@
 
 Part of [TruAgent](https://github.com/truagent-world) · [Read Online](https://truagent-world.github.io/handbook.html) · [Website](https://truagent-world.github.io/)
 
-Rendered online at <https://truagent-world.github.io/handbook.html> and bundled offline inside the local [TruLab](https://github.com/truagent-world/TruLab) web server. After editing Markdown or SVG files here, rebuild from the sibling [Frontend](https://github.com/truagent-world/Frontend) repository with `python3 builder/build-handbook.py`.
-
 ## Contents
 
 ### [Guide](guide/README.md) — Practical Workflows
