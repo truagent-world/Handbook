@@ -103,7 +103,7 @@ Handy flags:
 | `--key-from <Run>/<Agent>` | Reuse an existing local key (`dsh` agents only) |
 | `--tasks-file <json>` | Append (or `"mode": "replace"`) external `tasks` and `events` |
 
-> **Heads up**: A Run can **converge** (go quiet) while some tasks are still unfinished. Always inspect the exit reason, task completion, and final world state separately — see [How a Run Ends](../concepts/02-kernel-design.md#how-a-run-ends).
+> **Heads up**: A Run can **converge** (go quiet) while some tasks are still unfinished. Always inspect the exit reason, task completion, and final world state separately.
 
 ### Interactive Console (Best for Debugging)
 

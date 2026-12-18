@@ -20,7 +20,7 @@ Rendered online at <https://truagent-world.github.io/handbook.html> and bundled 
 ### [Concepts](concepts/README.md) — How TruAgent Works
 
 - [01 Design & Architecture](concepts/01-design-and-architecture.md) — Motivation, Environment as a Service, the three guiding principles (`Realism`, `Observability`, `Scalability`), and the four-layer architecture.
-- [02 Kernel Design](concepts/02-kernel-design.md) — Kernel mediation across three primitives and two pipes, a zoom-in on `WorldGateway` and L1/L2 extensions, turns, and convergence.
+- [02 Kernel Design](concepts/02-kernel-design.md) — Kernel mediation across three primitives and two pipes, a zoom-in on `WorldGateway` and L1/L2 extensions, and agent-facing prompts.
 - [03 Scenario Protocol](concepts/03-scenario-protocol.md) — How scenario packages compile deterministically into Core IR.
 
 ### [Scenarios](scenarios/README.md) — Built-in Environments

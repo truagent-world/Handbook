@@ -40,7 +40,7 @@ Zooming into the left pillar above: every read, write, and guard check targeting
 - **L1 declarative rules** live in `scenario.json` (resources, RBAC, locking).
 - **L2 domain handlers** (`WorldHandler` in `world/handler.py`) are optional Python classes with `@action`, `@query`, `@guard`, and `@invariant` using `self.tx`, `self.files`, and read-only `self.workspaces`. Handlers only know about actors and world state — never channels, tasks, or scheduling.
 
-### What the Platform Provides to Agents
+## What the Platform Provides to Agents
 
 Platform-generated sections stay cleanly separated from scenario author prompts, and channel messages preserve sender names and sequence numbers:
 
