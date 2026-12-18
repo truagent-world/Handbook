@@ -23,4 +23,4 @@ trulab run DemoRun --scenario <scenario> --non-interactive --idle-timeout 60 --d
 ```
 ---
 
-[Handbook Index](../README.md) · [01 CLI Quickstart](../guide/01-quickstart.md) · [04 Scenario Protocol](../concepts/04-scenario-protocol.md) · [Scenario Contract](../reference/scenario-contract.md)
+[Handbook Index](../README.md) · [01 CLI Quickstart](../guide/01-quickstart.md) · [03 Scenario Protocol](../concepts/03-scenario-protocol.md) · [Scenario Contract](../reference/scenario-contract.md)

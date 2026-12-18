@@ -23,7 +23,7 @@ In Open Library, one agent corrects a book’s publication year while another mo
 
 ## Keep Exploring
 
-- Understand the ideas behind TruAgent → [Concepts](../concepts/01-design-philosophy.md)
+- Understand the ideas behind TruAgent → [Concepts](../concepts/01-design-and-architecture.md)
 - Browse built-in environments → [Scenarios](../scenarios/README.md)
 - Look up schema fields or `usage.json` → [Reference](../reference/README.md)
 

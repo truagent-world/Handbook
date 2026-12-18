@@ -76,7 +76,7 @@ python3 tools/check_env.py --json              # Machine-readable JSON output
 - **Symptom**: The Run ends quickly before delayed tickets or Wave 2 events fire.
 - **Fix**:
   1. **Check your time limit**: In `openlibrary_sampled`, delayed events arrive at `45s` (Issue `#14666`), `90s` (duplicate report), `135s` (year `2098` investigation), and `180s` (Wave 2 + change-stream audit). Make sure `--duration` leaves room for both arrival and execution.
-  2. **Check `blocking` and `--idle-timeout`**: Events default to `blocking: false`, so an idle gap can trigger early convergence. Set `"blocking": true` on events that must fire, or raise/omit `--idle-timeout` while debugging (see [How a Run Ends](../concepts/03-kernel-design.md#how-a-run-ends)).
+  2. **Check `blocking` and `--idle-timeout`**: Events default to `blocking: false`, so an idle gap can trigger early convergence. Set `"blocking": true` on events that must fire, or raise/omit `--idle-timeout` while debugging (see [How a Run Ends](../concepts/02-kernel-design.md#how-a-run-ends)).
 
 ### 7. Missing Saved Run, `409` Delete Error, or Resume Fingerprint Mismatch
 

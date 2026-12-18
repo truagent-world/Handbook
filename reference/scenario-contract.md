@@ -52,7 +52,7 @@ scenarios/<scenario>/
 4. **Auto-Registered Read-Only Directories**: `world/public/<rel>` registers as `public/<rel>` (`read_by: ["*"]`); `world/private/<Owner>/<rel>` registers as `private/<Owner>/<rel>` where `<Owner>` is a declared Agent, Group, or pool. Explicit `world.files.items` override auto entries; auto entries are strictly read-only.
 5. **`database.defaults` & Table Introspection**: `world.database.defaults` allows only `read_by` and `concurrency` (putting write keys in `defaults` fails validation). When set, TruLab introspects SQLite user tables (skipping `sqlite_*`), applies defaults, and merges `tables.<name>` overrides. Set `"read_by": []` to revoke inherited reads; writes always require per-table rules or L2 actions.
 
-> For prompt boundaries, see [Where Scenario Prompts Live](../concepts/04-scenario-protocol.md#where-scenario-prompts-live) and [What the Platform Provides to Agents](../concepts/03-kernel-design.md#what-the-platform-provides-to-agents).
+> For prompt boundaries, see [Where Scenario Prompts Live](../concepts/03-scenario-protocol.md#where-scenario-prompts-live) and [What the Platform Provides to Agents](../concepts/02-kernel-design.md#what-the-platform-provides-to-agents).
 
 ---
 
@@ -303,4 +303,4 @@ trulab scenario import scenarios/<scenario>
 
 ---
 
-[Reference Index](README.md) · [Token Usage](usage.md) · [04 Scenario Protocol](../concepts/04-scenario-protocol.md)
+[Reference Index](README.md) · [Token Usage](usage.md) · [03 Scenario Protocol](../concepts/03-scenario-protocol.md)

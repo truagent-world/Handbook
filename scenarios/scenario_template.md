@@ -39,4 +39,4 @@ Two declarations expanding into 3 runtime actors:
 
 ---
 
-[Scenarios Index](README.md) · [02 Custom Code](../guide/02-custom-code.md) · [04 Scenario Protocol](../concepts/04-scenario-protocol.md) · [Scenario Contract](../reference/scenario-contract.md)
+[Scenarios Index](README.md) · [02 Custom Code](../guide/02-custom-code.md) · [03 Scenario Protocol](../concepts/03-scenario-protocol.md) · [Scenario Contract](../reference/scenario-contract.md)

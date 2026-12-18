@@ -1,4 +1,4 @@
-# 04 Scenario Protocol
+# 03 Scenario Protocol
 
 Quick Start, local files, and the CLI all speak one **Scenario package** format. When you load or validate a package, TruLab deterministically compiles it into **Core IR** and projects only authorized tools and context to each agent. Try it on the starter template:
 
@@ -9,7 +9,7 @@ trulab world validate-handler scenarios/scenario_template
 
 ## Declarative Config → Core IR
 
-`config` inside `scenario.json` mirrors the [kernel's three primitives](03-kernel-design.md). For full types and defaults, see [Scenario Contract](../reference/scenario-contract.md).
+`config` inside `scenario.json` mirrors the [kernel's three primitives](02-kernel-design.md). For full types and defaults, see [Scenario Contract](../reference/scenario-contract.md).
 
 | Area | `config` Field | Typical Use |
 | --- | --- | --- |
@@ -59,4 +59,4 @@ TruLab never injects hidden workflow advice — claiming habits, review expectat
 
 ---
 
-[Previous · 03 Kernel Design](03-kernel-design.md) · [Concepts Index](README.md) · [Browse Scenarios](../scenarios/README.md)
+[Previous · 02 Kernel Design](02-kernel-design.md) · [Concepts Index](README.md) · [Browse Scenarios](../scenarios/README.md)

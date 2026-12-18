@@ -47,4 +47,4 @@ Five specialized roles (Quick Start UI display labels in parentheses):
 
 ---
 
-[Scenarios Index](README.md) · [04 Scenario Protocol](../concepts/04-scenario-protocol.md) · [Scenario Contract](../reference/scenario-contract.md)
+[Scenarios Index](README.md) · [03 Scenario Protocol](../concepts/03-scenario-protocol.md) · [Scenario Contract](../reference/scenario-contract.md)

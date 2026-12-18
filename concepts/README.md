@@ -1,13 +1,12 @@
 # Concepts
 
-Four short chapters explaining **why TruAgent exists** and **how it works under the hood**. They read best in order from `01` to `04`.
+Three chapters explaining **why TruAgent exists**, **how the platform is structured**, and **how it works under the hood**. They read best in order from `01` to `03`.
 
 | # | Chapter |
 | --- | --- |
-| 01 | [Design Philosophy](01-design-philosophy.md) | 
-| 02 | [Overall Architecture](02-overall-architecture.md) | 
-| 03 | [Kernel Design](03-kernel-design.md) | 
-| 04 | [Scenario Protocol](04-scenario-protocol.md) | 
+| 01 | [Design & Architecture](01-design-and-architecture.md) |
+| 02 | [Kernel Design](02-kernel-design.md) |
+| 03 | [Scenario Protocol](03-scenario-protocol.md) |
 
 ## Continue Exploring
 

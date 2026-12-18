@@ -13,7 +13,7 @@ Use TruAgent’s visual 5-step **Quick Start** builder (**Scenario → Agents �
 
 The task count includes scheduled tasks. When it reaches 100%, agents can still discuss results or work on follow-ups. Quick Start waits for **30 continuous seconds** with no active agents, ready work, pending retries, or `blocking: true` events (matching `--idle-timeout 30` in the CLI). The time limit still applies.
 
-In **Run History**, **Converged** and **Time limit reached** explain why the run ended, while **Completed** and **Incomplete** describe the selected work. A run can converge with unfinished tasks if no agent has another turn to take — see [How a Run Ends](../concepts/03-kernel-design.md#how-a-run-ends).
+In **Run History**, **Converged** and **Time limit reached** explain why the run ended, while **Completed** and **Incomplete** describe the selected work. A run can converge with unfinished tasks if no agent has another turn to take — see [How a Run Ends](../concepts/02-kernel-design.md#how-a-run-ends).
 
 ## Check the Result
 

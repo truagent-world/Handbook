@@ -38,4 +38,4 @@ A realistic customer-support desk backed by the full upstream τ-bench retail da
 
 ---
 
-[Scenarios Index](README.md) · [04 Scenario Protocol](../concepts/04-scenario-protocol.md) · [Scenario Contract](../reference/scenario-contract.md)
+[Scenarios Index](README.md) · [03 Scenario Protocol](../concepts/03-scenario-protocol.md) · [Scenario Contract](../reference/scenario-contract.md)
